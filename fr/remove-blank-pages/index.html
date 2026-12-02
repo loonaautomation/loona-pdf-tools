@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Supprimer les pages vierges - Loona PDF Tools","url":"https://pdf.loonaautomation.com/fr/remove-blank-pages/","description":"Supprimez les pages vierges d'un PDF gratuitement en ligne : les pages sont rendues et vérifiées pixel par pixel, les pages presque vides sont listées honnêtement avec leur couverture d'encre, et supprimées - les pages de contenu restent intactes. Dans le navigateur.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript requis","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Supprimer les pages vierges - Loona PDF Tools","url":"https://pdf.loonaautomation.com/fr/remove-blank-pages/","description":"Supprimez les pages vierges d'un PDF gratuitement en ligne : les pages sont rendues et vérifiées pixel par pixel, les pages presque vides sont listées honnêtement avec leur couverture d'encre, et supprimées - les pages de contenu restent intactes. Dans le navigateur.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript requis","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment l'outil décide-t-il qu'une page est vierge ?","acceptedAnswer":{"@type":"Answer","text":"Chaque page est rendue et ses pixels sont comptés : tout pixel nettement plus foncé que le fond papier compte comme de l'encre. Si l'encre couvre moins que votre pourcentage seuil de la page, elle est signalée vierge. Le pourcentage exact de chaque page est affiché, donc la décision est transparente."}},{"@type":"Question","name":"Une page avec seulement un numéro de page sera-t-elle supprimée ?","acceptedAnswer":{"@type":"Answer","text":"Possiblement, au seuil souple de 1% - dans notre propre test, un chiffre seul comme numéro de page mesurait environ 0.006% de couverture, donc il est signalé aux réglages 0.05% et 0.2% et gardé uniquement au réglage ultra-strict de 0.005%. Vérifiez la liste avant de télécharger : chaque page affiche son pourcentage mesuré, donc vous pouvez juger vous-même les pages limites."}},{"@type":"Question","name":"Et le contenu pâle ou gris clair ?","acceptedAnswer":{"@type":"Answer","text":"Les pixels doivent être nettement plus foncés que le quasi-blanc pour compter comme de l'encre, donc un crayon très pâle ou un filigrane clair peut ne pas être enregistré. Si un scan est pâle dans l'ensemble, préférez le seuil strict et examinez les pourcentages."}},{"@type":"Question","name":"Les pages supprimées sont-elles récupérables ?","acceptedAnswer":{"@type":"Answer","text":"Pas depuis le fichier téléchargé - gardez votre original. La copie nettoyée ne contient que les pages qui ont passé le contrôle."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Politique de confidentialité</a>
 <a href="../terms.html">Conditions d'utilisation</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Outils PDF en ligne gratuits qui fonctionnent à 100% dans votre navigateur.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Outils PDF en ligne gratuits qui fonctionnent à 100% dans votre navigateur.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
