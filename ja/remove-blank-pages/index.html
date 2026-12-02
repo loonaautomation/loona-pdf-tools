@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"空白ページを削除 - Loona PDF Tools","url":"https://pdf.loonaautomation.com/ja/remove-blank-pages/","description":"PDFから空白ページを無料でオンライン削除：ページが描画され、ピクセルごとに確認され、ほぼ空のページはインク被覆率とともに正直に一覧表示され、削除されます。内容のあるページはそのままです。ブラウザ内で。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScriptが必要です","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"空白ページを削除 - Loona PDF Tools","url":"https://pdf.loonaautomation.com/ja/remove-blank-pages/","description":"PDFから空白ページを無料でオンライン削除：ページが描画され、ピクセルごとに確認され、ほぼ空のページはインク被覆率とともに正直に一覧表示され、削除されます。内容のあるページはそのままです。ブラウザ内で。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScriptが必要です","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ツールはどのようにページが空白だと判断しますか？","acceptedAnswer":{"@type":"Answer","text":"各ページが描画され、そのピクセルが数えられます：紙の背景より明らかに暗いピクセルはインクとして数えられます。インクが設定したしきい値のパーセンテージ未満しかページを覆っていない場合、空白と判定されます。すべてのページの正確なパーセンテージが表示されるため、判断は透明です。"}},{"@type":"Question","name":"ページ番号だけのページは削除されますか？","acceptedAnswer":{"@type":"Answer","text":"緩めの1%しきい値では、その可能性があります。私たち自身のテストでは、ページ番号としての単独の数字が約0.006%の被覆率を測定したため、0.05%と0.2%の設定ではフラグが立ち、超厳密な0.005%設定でのみ保持されます。ダウンロード前にリストを確認してください：すべてのページに測定されたパーセンテージが表示されるため、境界ページを自分で判断できます。"}},{"@type":"Question","name":"薄い、または薄いグレーの内容はどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"ピクセルは、インクとして数えられるには、ほぼ白よりはっきり暗くなければなりません。そのため、非常に薄い鉛筆や薄い透かしは検出されないことがあります。スキャン全体が薄い場合は、厳密なしきい値を優先し、パーセンテージを確認してください。"}},{"@type":"Question","name":"削除したページは復元できますか？","acceptedAnswer":{"@type":"Answer","text":"ダウンロードしたファイルからはできません。元のファイルを保管してください。クリーニング済みのコピーには、合格したページだけが含まれます。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">プライバシーポリシー</a>
 <a href="../terms.html">利用規約</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. ブラウザ上で100%動作する無料のオンラインPDFツールです。</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. ブラウザ上で100%動作する無料のオンラインPDFツールです。</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/ja/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/ja/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/ja/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/ja/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
