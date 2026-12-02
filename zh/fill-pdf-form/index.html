@@ -125,7 +125,7 @@ footer.site{background:var(--teal);color:#cfe0d6;margin-top:44px}
 .flatopt .t{font-weight:600;color:var(--teal);font-size:.95rem}
 .flatopt .d{font-size:.88rem;color:var(--mut)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"填写 PDF 表单 - Loona PDF Tools","url":"https://pdf.loonaautomation.com/zh/fill-pdf-form/","description":"在线免费填写可填写的 PDF 表单。上传带有表单字段的 PDF，在其文本框、复选框、下拉菜单和单选按钮中输入，然后下载完成的 PDF。无需注册；一切都在您的浏览器中私密运行。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"需要 JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"填写 PDF 表单 - Loona PDF Tools","url":"https://pdf.loonaautomation.com/zh/fill-pdf-form/","description":"在线免费填写可填写的 PDF 表单。上传带有表单字段的 PDF，在其文本框、复选框、下拉菜单和单选按钮中输入，然后下载完成的 PDF。无需注册；一切都在您的浏览器中私密运行。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"需要 JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么工具说我的 PDF 没有表单字段？","acceptedAnswer":{"@type":"Answer","text":"许多看起来像表单的 PDF 实际上是平面页面——线条和框只是绘图，文件内部没有真正可填写的字段。只有用真正的表单字段（AcroForm）创建的 PDF 才能以这种方式填写。扫描的纸质表单几乎总是平面的。"}},{"@type":"Question","name":"压平和不压平有什么区别？","acceptedAnswer":{"@type":"Answer","text":"不压平时，您的答案存储在表单字段中，之后仍可在任何 PDF 编辑器中编辑。压平将答案固化到页面本身中：它们按所见打印，但字段消失，无法再更改。"}},{"@type":"Question","name":"支持哪些字段类型？","acceptedAnswer":{"@type":"Answer","text":"文本字段（包括多行）、复选框、下拉列表、单选按钮组和选项列表。签名字段和推送按钮不能用文字填写，仅列出供参考。"}},{"@type":"Question","name":"我的表单答案会被上传到任何地方吗？","acceptedAnswer":{"@type":"Answer","text":"不。PDF 完全在您的浏览器内用 pdf-lib 打开和填写。不会上传、存储或被我们看到任何内容。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -135,7 +135,7 @@ footer.site{background:var(--teal);color:#cfe0d6;margin-top:44px}
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -203,7 +203,8 @@ footer.site{background:var(--teal);color:#cfe0d6;margin-top:44px}
 <a href="../privacy.html">隐私政策</a>
 <a href="../terms.html">使用条款</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools。在浏览器中 100% 运行的免费在线 PDF 工具。</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools。在浏览器中 100% 运行的免费在线 PDF 工具。</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script>/*loona-pwa*/(function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../../sw.js').catch(function(){});});}var D=null;function S(){return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;}function B(m){if(S()||document.getElementById('loona-install-btn'))return;var b=document.createElement('button');b.id='loona-install-btn';b.type='button';b.textContent=String.fromCodePoint(0x1F4F2)+' Install App';b.setAttribute('style','position:fixed;right:16px;bottom:16px;z-index:2147483000;background:#062e2a;color:#fff;border:1px solid #c9a227;border-radius:999px;padding:11px 18px;font:600 14px/1.2 system-ui,-apple-system,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer');b.addEventListener('click',function(){if(m==='p'&&D){D.prompt();D.userChoice.then(function(){D=null;b.remove();});}else{alert('Install this app: tap the Share button, then choose "Add to Home Screen".');}});document.body.appendChild(b);}window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();D=e;B('p');});window.addEventListener('appinstalled',function(){var b=document.getElementById('loona-install-btn');if(b)b.remove();});if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!S()){window.addEventListener('load',function(){B('i');});}})();</script>
 </body>
 </html>

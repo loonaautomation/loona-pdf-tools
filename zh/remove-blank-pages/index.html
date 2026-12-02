@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"删除空白页 - Loona PDF Tools","url":"https://pdf.loonaautomation.com/zh/remove-blank-pages/","description":"在线免费从 PDF 中删除空白页：页面被渲染并逐像素检查，近乎空白的页面连同其墨迹覆盖率诚实地列出，并被删除——内容页面保持不变。在浏览器中完成。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"需要 JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"删除空白页 - Loona PDF Tools","url":"https://pdf.loonaautomation.com/zh/remove-blank-pages/","description":"在线免费从 PDF 中删除空白页：页面被渲染并逐像素检查，近乎空白的页面连同其墨迹覆盖率诚实地列出，并被删除——内容页面保持不变。在浏览器中完成。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"需要 JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"工具如何判断一页为空白？","acceptedAnswer":{"@type":"Answer","text":"每个页面都会被渲染并统计其像素：任何明显比纸张背景深的像素都算作墨迹。如果墨迹覆盖的页面比例低于您的阈值百分比，它就会被标记为空白。每个页面的确切百分比都会显示，因此决定是透明的。"}},{"@type":"Question","name":"只有页码的页面会被删除吗？","acceptedAnswer":{"@type":"Answer","text":"可能，在宽松的 1% 阈值下——在我们自己的测试中，作为页码的单个数字测得约 0.006% 的覆盖率，因此它在 0.05% 和 0.2% 设置下被标记，仅在超严格的 0.005% 设置下被保留。下载前检查列表：每个页面都显示其测量的百分比，因此您可以自己判断临界页面。"}},{"@type":"Question","name":"淡色或浅灰色内容怎么办？","acceptedAnswer":{"@type":"Answer","text":"像素必须明显比近白色深才算墨迹，因此非常淡的铅笔或浅色水印可能不会被统计。如果扫描件整体很淡，请优先选择严格阈值并查看百分比。"}},{"@type":"Question","name":"删除的页面可以恢复吗？","acceptedAnswer":{"@type":"Answer","text":"不能从下载的文件中——请保留您的原件。清理后的副本只包含通过的页面。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">隐私政策</a>
 <a href="../terms.html">使用条款</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools。在浏览器中 100% 运行的免费在线 PDF 工具。</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools。在浏览器中 100% 运行的免费在线 PDF 工具。</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/zh/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
