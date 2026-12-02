@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Видалити порожні сторінки - Loona PDF Tools","url":"https://pdf.loonaautomation.com/uk/remove-blank-pages/","description":"Видаляйте порожні сторінки з PDF безкоштовно онлайн: сторінки відтворюються й перевіряються піксель за пікселем, майже порожні сторінки чесно перелічуються з їхнім покриттям чорнилом і видаляються — сторінки з вмістом залишаються недоторканими. У браузері.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Потрібен JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Видалити порожні сторінки - Loona PDF Tools","url":"https://pdf.loonaautomation.com/uk/remove-blank-pages/","description":"Видаляйте порожні сторінки з PDF безкоштовно онлайн: сторінки відтворюються й перевіряються піксель за пікселем, майже порожні сторінки чесно перелічуються з їхнім покриттям чорнилом і видаляються — сторінки з вмістом залишаються недоторканими. У браузері.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Потрібен JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як інструмент вирішує, що сторінка порожня?","acceptedAnswer":{"@type":"Answer","text":"Кожна сторінка відтворюється, і її пікселі підраховуються: будь-який піксель, помітно темніший за тло паперу, зараховується як чорнило. Якщо чорнило покриває менше за ваш пороговий відсоток сторінки, вона позначається як порожня. Точний відсоток для кожної сторінки показується, тож рішення прозоре."}},{"@type":"Question","name":"Чи буде видалено сторінку лише з номером сторінки?","acceptedAnswer":{"@type":"Answer","text":"Можливо, за м’якого порогу 1% — у нашому власному тесті самотня цифра як номер сторінки вимірялася приблизно на 0.006% покриття, тож вона позначається за налаштувань 0.05% і 0.2% і зберігається лише за надзвичайно суворого налаштування 0.005%. Перевірте список перед завантаженням: кожна сторінка показує свій виміряний відсоток, щоб ви могли самі судити про межові сторінки."}},{"@type":"Question","name":"А як щодо блідого або світло-сірого вмісту?","acceptedAnswer":{"@type":"Answer","text":"Пікселі мають бути явно темнішими за майже білий, щоб зараховуватися як чорнило, тож дуже блідий олівець або світлий водяний знак можуть не зареєструватися. Якщо скан загалом блідий, віддавайте перевагу суворому порогу й переглядайте відсотки."}},{"@type":"Question","name":"Чи можна відновити видалені сторінки?","acceptedAnswer":{"@type":"Answer","text":"Не із завантаженого файла — зберігайте свій оригінал. Очищена копія містить лише сторінки, які пройшли перевірку."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Політика конфіденційності</a>
 <a href="../terms.html">Умови використання</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Безкоштовні онлайн-інструменти для роботи з PDF, які працюють на 100% у вашому браузері.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Безкоштовні онлайн-інструменти для роботи з PDF, які працюють на 100% у вашому браузері.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/uk/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/uk/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/uk/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/uk/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
