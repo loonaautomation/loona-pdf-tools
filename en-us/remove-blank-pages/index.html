@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Remove Blank Pages - Loona PDF Tools","url":"https://pdf.loonaautomation.com/en-us/remove-blank-pages/","description":"Remove blank pages from a PDF free online: pages are rendered and checked pixel by pixel, near-empty pages are listed honestly with their ink coverage, and removed - content pages stay untouched. In-browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Remove Blank Pages - Loona PDF Tools","url":"https://pdf.loonaautomation.com/en-us/remove-blank-pages/","description":"Remove blank pages from a PDF free online: pages are rendered and checked pixel by pixel, near-empty pages are listed honestly with their ink coverage, and removed - content pages stay untouched. In-browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the tool decide a page is blank?","acceptedAnswer":{"@type":"Answer","text":"Each page is rendered and its pixels are counted: any pixel noticeably darker than the paper background counts as ink. If ink covers less than your threshold percentage of the page, it is flagged blank. The exact percentage for every page is shown, so the decision is transparent."}},{"@type":"Question","name":"Will a page with only a page number be removed?","acceptedAnswer":{"@type":"Answer","text":"Possibly, at the loose 1% threshold - in our own test a lone digit as a page number measured about 0.006% coverage, so it is flagged at the 0.05% and 0.2% settings and kept only at the ultra-strict 0.005% setting. Check the list before downloading: every page shows its measured percentage, so you can judge borderline pages yourself."}},{"@type":"Question","name":"What about faint or light-gray content?","acceptedAnswer":{"@type":"Answer","text":"Pixels must be clearly darker than near-white to count as ink, so very faint pencil or a light watermark may not register. If a scan is faint overall, prefer the strict threshold and review the percentages."}},{"@type":"Question","name":"Are removed pages recoverable?","acceptedAnswer":{"@type":"Answer","text":"Not from the downloaded file - keep your original. The cleaned copy contains only the pages that passed."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Privacy Policy</a>
 <a href="../terms.html">Terms of Use</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Free online PDF tools that run 100% in your browser.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Free online PDF tools that run 100% in your browser.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/en-us/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/en-us/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/en-us/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/en-us/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../lib/pdf-lib.min.js"></script>
 <script src="../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../lib/pdf.worker.min.js';</script>
