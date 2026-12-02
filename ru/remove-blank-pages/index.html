@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Удалить пустые страницы — Loona PDF Tools","url":"https://pdf.loonaautomation.com/ru/remove-blank-pages/","description":"Удаляйте пустые страницы из PDF бесплатно онлайн: страницы отображаются и проверяются попиксельно, почти пустые страницы честно перечисляются с их покрытием чернилами и удаляются — страницы с содержимым остаются нетронутыми. В браузере.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Требуется JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Удалить пустые страницы — Loona PDF Tools","url":"https://pdf.loonaautomation.com/ru/remove-blank-pages/","description":"Удаляйте пустые страницы из PDF бесплатно онлайн: страницы отображаются и проверяются попиксельно, почти пустые страницы честно перечисляются с их покрытием чернилами и удаляются — страницы с содержимым остаются нетронутыми. В браузере.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Требуется JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как инструмент определяет, что страница пустая?","acceptedAnswer":{"@type":"Answer","text":"Каждая страница отображается, и её пиксели подсчитываются: любой пиксель, заметно темнее фона бумаги, считается чернилами. Если чернила покрывают меньше вашего порогового процента страницы, она помечается как пустая. Точный процент для каждой страницы отображается, поэтому решение прозрачно."}},{"@type":"Question","name":"Будет ли удалена страница, на которой только номер страницы?","acceptedAnswer":{"@type":"Answer","text":"Возможно, при свободном пороге 1% — в нашем собственном тесте одна цифра в качестве номера страницы дала около 0.006% покрытия, поэтому она помечается при настройках 0.05% и 0.2% и сохраняется только при сверхстрогой настройке 0.005%. Проверьте список перед скачиванием: каждая страница показывает её измеренный процент, чтобы вы могли сами оценить пограничные страницы."}},{"@type":"Question","name":"А как насчёт слабого или светло-серого содержимого?","acceptedAnswer":{"@type":"Answer","text":"Пиксели должны быть явно темнее почти белого, чтобы считаться чернилами, поэтому очень бледный карандаш или светлый водяной знак могут не зарегистрироваться. Если скан в целом бледный, предпочтите строгий порог и проверьте проценты."}},{"@type":"Question","name":"Можно ли восстановить удалённые страницы?","acceptedAnswer":{"@type":"Answer","text":"Не из скачанного файла — сохраните ваш оригинал. Очищенная копия содержит только страницы, прошедшие проверку."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Политика конфиденциальности</a>
 <a href="../terms.html">Условия использования</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Бесплатные онлайн-инструменты для PDF, которые работают на 100% в вашем браузере.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Бесплатные онлайн-инструменты для PDF, которые работают на 100% в вашем браузере.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/ru/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/ru/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/ru/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/ru/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
