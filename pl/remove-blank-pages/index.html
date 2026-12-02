@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Usuń puste strony – Loona PDF Tools","url":"https://pdf.loonaautomation.com/pl/remove-blank-pages/","description":"Usuwaj puste strony z PDF-a za darmo online: strony są renderowane i sprawdzane piksel po pikselu, prawie puste strony są uczciwie wymieniane wraz z ich pokryciem tuszem i usuwane – strony z treścią pozostają nienaruszone. W przeglądarce.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Wymaga JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Usuń puste strony – Loona PDF Tools","url":"https://pdf.loonaautomation.com/pl/remove-blank-pages/","description":"Usuwaj puste strony z PDF-a za darmo online: strony są renderowane i sprawdzane piksel po pikselu, prawie puste strony są uczciwie wymieniane wraz z ich pokryciem tuszem i usuwane – strony z treścią pozostają nienaruszone. W przeglądarce.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Wymaga JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Jak narzędzie decyduje, że strona jest pusta?","acceptedAnswer":{"@type":"Answer","text":"Każda strona jest renderowana i jej piksele są liczone: każdy piksel wyraźnie ciemniejszy niż tło papieru liczy się jako tusz. Jeśli tusz pokrywa mniej niż Twój procent progowy strony, jest ona oznaczana jako pusta. Dokładny procent dla każdej strony jest pokazywany, więc decyzja jest przejrzysta."}},{"@type":"Question","name":"Czy strona tylko z numerem strony zostanie usunięta?","acceptedAnswer":{"@type":"Answer","text":"Możliwe, przy luźnym progu 1% – w naszym własnym teście samotna cyfra jako numer strony zmierzyła około 0.006% pokrycia, więc jest oznaczana przy ustawieniach 0.05% i 0.2% oraz zachowywana tylko przy ultra rygorystycznym ustawieniu 0.005%. Sprawdź listę przed pobraniem: każda strona pokazuje swój zmierzony procent, abyś mógł sam ocenić graniczne strony."}},{"@type":"Question","name":"A co z bladą lub jasnoszarą treścią?","acceptedAnswer":{"@type":"Answer","text":"Piksele muszą być wyraźnie ciemniejsze niż prawie białe, aby liczyć się jako tusz, więc bardzo blady ołówek lub jasny znak wodny może się nie zarejestrować. Jeśli skan jest ogólnie blady, preferuj rygorystyczny próg i przejrzyj procenty."}},{"@type":"Question","name":"Czy usunięte strony da się odzyskać?","acceptedAnswer":{"@type":"Answer","text":"Nie z pobranego pliku – zachowaj swój oryginał. Oczyszczona kopia zawiera tylko strony, które przeszły."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Polityka prywatności</a>
 <a href="../terms.html">Warunki korzystania</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Darmowe narzędzia PDF online, które działają w 100% w Twojej przeglądarce.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Darmowe narzędzia PDF online, które działają w 100% w Twojej przeglądarce.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/pl/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/pl/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/pl/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/pl/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
