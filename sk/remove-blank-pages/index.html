@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Odstrániť prázdne stránky - Loona PDF Tools","url":"https://pdf.loonaautomation.com/sk/remove-blank-pages/","description":"Odstráňte prázdne stránky z PDF zadarmo online: stránky sa vykreslia a skontrolujú pixel po pixeli, takmer prázdne stránky sa úprimne zobrazia s ich pokrytím atramentom a odstránia sa - stránky s obsahom zostanú nedotknuté. V prehliadači.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Vyžaduje JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Odstrániť prázdne stránky - Loona PDF Tools","url":"https://pdf.loonaautomation.com/sk/remove-blank-pages/","description":"Odstráňte prázdne stránky z PDF zadarmo online: stránky sa vykreslia a skontrolujú pixel po pixeli, takmer prázdne stránky sa úprimne zobrazia s ich pokrytím atramentom a odstránia sa - stránky s obsahom zostanú nedotknuté. V prehliadači.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Vyžaduje JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ako nástroj rozhodne, že stránka je prázdna?","acceptedAnswer":{"@type":"Answer","text":"Každá stránka sa vykreslí a jej pixely sa spočítajú: každý pixel citeľne tmavší než pozadie papiera sa počíta ako atrament. Ak atrament pokrýva menej než vaše prahové percento stránky, označí sa ako prázdna. Presné percento pre každú stránku sa zobrazí, takže rozhodnutie je transparentné."}},{"@type":"Question","name":"Odstráni sa stránka len s číslom stránky?","acceptedAnswer":{"@type":"Answer","text":"Možno, pri voľnom prahu 1 % - v našom vlastnom teste osamotená číslica ako číslo stránky namerala približne 0.006 % pokrytie, takže sa označí pri nastaveniach 0.05 % a 0.2 % a zachová sa len pri mimoriadne prísnom nastavení 0.005 %. Pred stiahnutím skontrolujte zoznam: každá stránka zobrazuje svoje namerané percento, takže hraničné stránky môžete posúdiť sami."}},{"@type":"Question","name":"Čo so slabým alebo svetlosivým obsahom?","acceptedAnswer":{"@type":"Answer","text":"Pixely musia byť jasne tmavšie než takmer biela, aby sa počítali ako atrament, takže veľmi slabá ceruzka alebo svetlý vodoznak sa nemusia zaregistrovať. Ak je sken celkovo slabý, uprednostnite prísny prah a prezrite si percentá."}},{"@type":"Question","name":"Dajú sa odstránené stránky obnoviť?","acceptedAnswer":{"@type":"Answer","text":"Nie zo stiahnutého súboru - ponechajte si svoj originál. Vyčistená kópia obsahuje len stránky, ktoré prešli."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Zásady ochrany osobných údajov</a>
 <a href="../terms.html">Podmienky používania</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Bezplatné online nástroje PDF, ktoré bežia na 100 % vo vašom prehliadači.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Bezplatné online nástroje PDF, ktoré bežia na 100 % vo vašom prehliadači.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
