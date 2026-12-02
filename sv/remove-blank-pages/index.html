@@ -127,7 +127,7 @@ input[type=color]{width:56px;height:38px;border:1.5px solid #cfc9ae;border-radiu
 input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right:7px}
 .log{background:#0e2420;color:#cfe8d8;border-radius:10px;padding:12px 15px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;white-space:pre-wrap;margin-top:12px;display:none}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ta bort tomma sidor - Loona PDF Tools","url":"https://pdf.loonaautomation.com/sv/remove-blank-pages/","description":"Ta bort tomma sidor från en PDF gratis online: sidor renderas och kontrolleras pixel för pixel, nästan tomma sidor listas ärligt med sin bläcktäckning, och tas bort - innehållssidor förblir orörda. I webbläsaren.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Kräver JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ta bort tomma sidor - Loona PDF Tools","url":"https://pdf.loonaautomation.com/sv/remove-blank-pages/","description":"Ta bort tomma sidor från en PDF gratis online: sidor renderas och kontrolleras pixel för pixel, nästan tomma sidor listas ärligt med sin bläcktäckning, och tas bort - innehållssidor förblir orörda. I webbläsaren.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Kräver JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hur avgör verktyget att en sida är tom?","acceptedAnswer":{"@type":"Answer","text":"Varje sida renderas och dess pixlar räknas: varje pixel som är märkbart mörkare än pappersbakgrunden räknas som bläck. Om bläck täcker mindre än din tröskelprocent av sidan flaggas den som tom. Den exakta procenten för varje sida visas, så beslutet är transparent."}},{"@type":"Question","name":"Kommer en sida med bara ett sidnummer att tas bort?","acceptedAnswer":{"@type":"Answer","text":"Möjligen, vid den lösa tröskeln på 1% - i vårt eget test mätte en ensam siffra som sidnummer cirka 0.006% täckning, så den flaggas vid inställningarna 0.05% och 0.2% och behålls bara vid den ultrastrikta inställningen 0.005%. Kontrollera listan innan nedladdning: varje sida visar sin uppmätta procent, så du kan bedöma gränsfallssidor själv."}},{"@type":"Question","name":"Vad gäller blekt eller ljusgrått innehåll?","acceptedAnswer":{"@type":"Answer","text":"Pixlar måste vara tydligt mörkare än nästan-vitt för att räknas som bläck, så mycket svag blyerts eller en ljus vattenstämpel kanske inte registreras. Om en skanning är svag överlag, föredra den strikta tröskeln och granska procenten."}},{"@type":"Question","name":"Går borttagna sidor att återställa?","acceptedAnswer":{"@type":"Answer","text":"Inte från den nedladdade filen - behåll originalet. Den rensade kopian innehåller bara sidorna som klarade sig."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -137,7 +137,7 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -212,7 +212,8 @@ input[type=checkbox].big{width:19px;height:19px;vertical-align:-3px;margin-right
 <a href="../privacy.html">Integritetspolicy</a>
 <a href="../terms.html">Användarvillkor</a>
 <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
-</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Gratis PDF-verktyg online som körs till 100% i din webbläsare.</div></footer>
+</div><div class="copyright">&copy; 2026 Loona Automation - Loona PDF Tools. Gratis PDF-verktyg online som körs till 100% i din webbläsare.</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 2px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/sv/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — all free tools</a> · <a href="https://image.loonaautomation.com/sv/" style="color:#cfe0d6;text-decoration:underline">Loona Image Tools</a> · <a href="https://invoice.loonaautomation.com/sv/" style="color:#cfe0d6;text-decoration:underline">Loona Invoice Generator</a> · <a href="https://text.loonaautomation.com/sv/" style="color:#cfe0d6;text-decoration:underline">Loona Text Tools</a></div>
+</footer>
 <script src="../../lib/pdf-lib.min.js"></script>
 <script src="../../lib/pdf.min.js"></script>
 <script>pdfjsLib.GlobalWorkerOptions.workerSrc='../../lib/pdf.worker.min.js';</script>
